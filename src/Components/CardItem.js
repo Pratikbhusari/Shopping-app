@@ -44,9 +44,9 @@ function CardItem({ products, addToCart , setProducts  ,  ItemDetail}) {
                                             (product.title)
                                     }
                                 </h1>
-                                <div className='ml-12 mt-2'>
+                                {/* <div className='ml-12 mt-2'>
                                     <img src={product.image} alt='error' className='w-[90px] h-[90px]' />
-                                </div>
+                                </div> */}
 
 
 
